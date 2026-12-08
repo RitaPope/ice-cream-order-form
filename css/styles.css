@@ -17,3 +17,11 @@ h1 {
 	font-size: 35px;
 	color: lightpink;
 }
+
+#form {
+	background-color: lightblue;
+	padding: 2rem;
+	display: block;
+	width: 400px;
+	margin: 0 auto;
+}
