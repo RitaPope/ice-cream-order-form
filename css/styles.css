@@ -24,18 +24,32 @@ h1 {
 	display: block;
 	width: 400px;
 	margin: 0 auto;
+	border: 2px solid gray;
 }
 
 input[type="text"],
 input[type="email"],
 input[type="tel"] {
 	color: green;
+	height: 30px;
 }
 
 input[type="submit"] {
 	background-color: green;
+	border: 2px solid gray;
 	border-radius: 20px;
 	padding: 1rem;
 	font-size: 20px;
 	font-family: "Finger paint";
+}
+
+p{
+	font-size: 30px;
+	font-weight: bold;
+}
+label[for="name"], label[for="email"], label[for="phone"], label[for="cone"], label[for="cup"], label[for="sprinkles"], label[for="fruit"], label[for="choc"]{
+	font-size: 25px;
+}
+#flavors{
+	height: 30px;
 }
