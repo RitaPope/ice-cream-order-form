@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Finger+Paint&family=Indie+Flower&display=swap");
+html {
+	box-sizing: border-box;
+	background-color: #fff8ec;
+	text-align: center;
+	font-family: "Indie Flower";
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: inherit;
+}
+
+h1 {
+	font-family: "Finger paint";
+	font-size: 35px;
+	color: lightpink;
+}
