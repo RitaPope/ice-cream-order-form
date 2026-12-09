@@ -43,7 +43,7 @@ input[type="submit"] {
 	font-family: "Finger paint";
 }
 
-p{
+p, label[for="flavors"]{
 	font-size: 30px;
 	font-weight: bold;
 }
