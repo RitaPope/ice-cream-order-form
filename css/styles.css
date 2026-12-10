@@ -43,13 +43,24 @@ input[type="submit"] {
 	font-family: "Finger paint";
 }
 
-p, label[for="flavors"]{
+p {
 	font-size: 30px;
 	font-weight: bold;
 }
-label[for="name"], label[for="email"], label[for="phone"], label[for="cone"], label[for="cup"], label[for="sprinkles"], label[for="fruit"], label[for="choc"]{
+label[for="name"],
+label[for="email"],
+label[for="phone"],
+label[for="cone"],
+label[for="cup"],
+label[for="sprinkles"],
+label[for="fruit"],
+label[for="choc"] {
 	font-size: 25px;
 }
-#flavors{
+#flavors {
 	height: 30px;
+}
+
+.hidden {
+	display: none;
 }
